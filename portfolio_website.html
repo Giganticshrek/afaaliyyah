@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Afa Aliyyah Azman - Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #0a0a0a;
+            color: #ffffff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 20px 40px;
+            background: linear-gradient(180deg, #1a1a1a 0%, #0a0a0a 100%);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            font-weight: 300;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+            color: #ffffff;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            color: #999;
+            font-weight: 300;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+            margin-top: 20px;
+        }
+
+        .project-card {
+            background: #1a1a1a;
+            border-radius: 8px;
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+            border: 1px solid #2a2a2a;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(255, 255, 255, 0.1);
+        }
+
+        .project-image {
+            width: 100%;
+            height: 250px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            color: rgba(255, 255, 255, 0.9);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .project-image::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(45deg, transparent 30%, rgba(255, 255, 255, 0.1) 50%, transparent 70%);
+            transform: translateX(-100%);
+            transition: transform 0.6s ease;
+        }
+
+        .project-card:hover .project-image::before {
+            transform: translateX(100%);
+        }
+
+        .project-info {
+            padding: 25px;
+        }
+
+        .project-info h3 {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+            font-weight: 400;
+            color: #ffffff;
+        }
+
+        .project-info p {
+            font-size: 0.95rem;
+            color: #888;
+            line-height: 1.5;
+        }
+
+        .project-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 15px;
+        }
+
+        .tag {
+            background: #2a2a2a;
+            padding: 5px 12px;
+            border-radius: 15px;
+            font-size: 0.85rem;
+            color: #999;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: #666;
+            font-size: 0.9rem;
+            margin-top: 60px;
+            border-top: 1px solid #2a2a2a;
+        }
+
+        .contact-links {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin-top: 20px;
+        }
+
+        .contact-links a {
+            color: #999;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .contact-links a:hover {
+            color: #ffffff;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+            
+            .gallery {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Different gradient colors for variety */
+        .project-card:nth-child(1) .project-image { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+        .project-card:nth-child(2) .project-image { background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); }
+        .project-card:nth-child(3) .project-image { background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); }
+        .project-card:nth-child(4) .project-image { background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%); }
+        .project-card:nth-child(5) .project-image { background: linear-gradient(135deg, #fa709a 0%, #fee140 100%); }
+        .project-card:nth-child(6) .project-image { background: linear-gradient(135deg, #30cfd0 0%, #330867 100%); }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>AFA ALIYYAH AZMAN</h1>
+        <p>Information Technology | Big Data Analytics | Application Developer</p>
+    </header>
+
+    <div class="container">
+        <div class="gallery">
+            <!-- Project 1 -->
+            <div class="project-card">
+                <div class="project-image">💧</div>
+                <div class="project-info">
+                    <h3>Smart Water Quality Monitoring System</h3>
+                    <p>IoT-based system using sensors for real-time water quality monitoring in industrial pipelines with cloud dashboard and maintenance alerts.</p>
+                    <div class="project-tags">
+                        <span class="tag">IoT</span>
+                        <span class="tag">Cloud</span>
+                        <span class="tag">Analytics</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-card">
+                <div class="project-image">📱</div>
+                <div class="project-info">
+                    <h3>Power Apps Toolbox Meeting Platform</h3>
+                    <p>Developed at PETRONAS to streamline daily meetings and improve activity tracking, integrated with SharePoint for seamless data management.</p>
+                    <div class="project-tags">
+                        <span class="tag">Power Apps</span>
+                        <span class="tag">SharePoint</span>
+                        <span class="tag">Enterprise</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="project-card">
+                <div class="project-image">😴</div>
+                <div class="project-info">
+                    <h3>Sleep Health & Lifestyle Visualization</h3>
+                    <p>Analyzed how lifestyle factors affect sleep quality using interactive Python visualizations to uncover trends and correlations in health data.</p>
+                    <div class="project-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">Data Viz</span>
+                        <span class="tag">Analytics</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 4 -->
+            <div class="project-card">
+                <div class="project-image">🚗</div>
+                <div class="project-info">
+                    <h3>Udrive - Student E-Hailing Service</h3>
+                    <p>Co-developed an innovative e-hailing app tailored for students, focusing on affordability, safety, and personalized transportation solutions.</p>
+                    <div class="project-tags">
+                        <span class="tag">Mobile App</span>
+                        <span class="tag">Business Model</span>
+                        <span class="tag">UX Design</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 5 -->
+            <div class="project-card">
+                <div class="project-image">🍽️</div>
+                <div class="project-info">
+                    <h3>Restaurant Menu Web System</h3>
+                    <p>Interactive restaurant menu system built with PHP, SQL, HTML, and JavaScript to enhance customer browsing and ordering experience.</p>
+                    <div class="project-tags">
+                        <span class="tag">PHP</span>
+                        <span class="tag">SQL</span>
+                        <span class="tag">Web Dev</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 6 -->
+            <div class="project-card">
+                <div class="project-image">🚌</div>
+                <div class="project-info">
+                    <h3>UTP CONNECT Transport App</h3>
+                    <p>Java-based transportation management application designed to help students navigate campus transport options efficiently.</p>
+                    <div class="project-tags">
+                        <span class="tag">Java</span>
+                        <span class="tag">OOP</span>
+                        <span class="tag">Mobile</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="contact-links">
+            <a href="mailto:afaaliyyah3003@gmail.com">Email</a>
+            <a href="https://linkedin.com/in/afa-aliyyah-azman-b87545267" target="_blank">LinkedIn</a>
+            <a href="https://github.com/yourusername" target="_blank">GitHub</a>
+        </div>
+        <p style="margin-top: 20px;">&copy; 2025 Afa Aliyyah Azman. All rights reserved.</p>
+    </footer>
+</body>
+</html>
